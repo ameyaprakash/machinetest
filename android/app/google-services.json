@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "473540606424",
+    "project_id": "weatherpro-481b3",
+    "storage_bucket": "weatherpro-481b3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:473540606424:android:00d0bfc1dfac1bd1ed5aad",
+        "android_client_info": {
+          "package_name": "com.example.sampleexam"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFA8KNZxdwQScGYULlkuda8VSwfYWryYY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
